@@ -1,13 +1,8 @@
+__pycache__/
+*.pyc
+ben_chain.json
 wallets.json
 wallets.vault
 wallets_50.json
-钱包/
-cold_registry.json
-cold_shares.json
-挖矿状态.json
-挖矿日志.txt
 FREEZE.lock
-ben_chain.json
-*.pyc
-__pycache__/
 .chain.lock
