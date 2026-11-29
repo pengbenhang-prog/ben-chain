@@ -6,10 +6,9 @@ BEN 是一条用 Python 写的区块链参考实现：比特币式的哈希链�
 
 ## 它现在是什么
 
-- 一条能在单机上完整运行的账本：区块、默克尔树、哈希链、工作量证明、账户余额、nonce 防重放
+- 一条能在单机上完整运行的账本：区块、默克尶树、哈希链、工作量证明、账户余额、nonce 防重放
 - 每笔交易需要两把私钥同时签名：secp256k1（ECDSA）与 ML-DSA-87（FIPS 204）
 - 一个加密密钥库（Argon2id + AES-256-GCM）
-- 一套独立编写的测试，覆盖篡改、增发、双花、量子攻击模拟
 
 ## 它现在不是什么
 
@@ -23,9 +22,9 @@ BEN 是一条用 Python 写的区块链参考实现：比特币式的哈希链�
 ```bash
 python -m pip install ecdsa dilithium-py cryptography argon2-cffi
 
-python ben_chain.py demo      # 建链、挖块、转账、跑三类攻击测试
-python ben_chain.py verify    # 校验全链
-python ben_chain.py info      # 供给参数与发行曲线
+python ben_cli.py demo        # 建链、挖块、转账、跑三类攻击测试
+python ben_cli.py verify      # 校验全链
+python ben_cli.py info        # 供给参数与发行曲线
 python ben_crypto.py selftest # 双重签名与密钥库自检
 ```
 
@@ -40,7 +39,8 @@ python ben_crypto.py selftest # 双重签名与密钥库自检
 
 | 文件 | 作用 |
 |---|---|
-| `ben_chain.py` | 区块、PoW、交易池、账本、独立重放校验、命令行 |
+| `ben_chain.py` | 区块、PoW、交易池、账本、独立重放校验 |
+| `ben_cli.py` | 演示、校验、余额、发行曲线四个命令 |
 | `ben_crypto.py` | 双重密钥、双签与验签、Argon2id + AES-256-GCM 密钥库 |
 | `README.md` | 本文件 |
 
